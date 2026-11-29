@@ -1,13 +1,13 @@
 [
   {
     "id": "whatsapp",
-    "enabled": false,
-    "value": ""
+    "enabled": true,
+    "value": "+79161151362"
   },
   {
     "id": "telegram",
-    "enabled": false,
-    "value": ""
+    "enabled": true,
+    "value": "@ZWWpsy"
   },
   {
     "id": "vk",
