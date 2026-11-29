@@ -51,9 +51,9 @@
     "id": "75b3bff2-71e9-4ae7-9679-94dba19a7ab6",
     "visible": true,
     "order": 4,
-    "category": "ukrasheniya",
+    "category": "работы-которые-уже-у-своих-хозяек",
     "name": "Серьги С-3",
-    "price": 2200,
+    "price": 0,
     "description": "УЕХАЛИ К ХОЗЯЙКЕ\nФриволите, ручная работа\nДиаметр 3,2 см",
     "media": [
       {
@@ -154,7 +154,7 @@
     "order": 10,
     "category": "ukrasheniya",
     "name": "Серьги С-9",
-    "price": 2200,
+    "price": 2000,
     "description": "Фриволите, ручная работа\nБусина-натуральный АГАТ\nБисер \"Черная ночь\"\nШвензы-серый металлик\nДиаметр 3,0 см",
     "media": [
       {
@@ -168,7 +168,7 @@
     "id": "3f943a2a-f26b-4771-a234-dd19ed16bfe7",
     "visible": true,
     "order": 11,
-    "category": "ukrasheniya",
+    "category": "работы-которые-уже-у-своих-хозяек",
     "name": "Кулон",
     "price": 0,
     "description": "Живет у хозяйки.",
@@ -189,9 +189,9 @@
     "id": "55710876-c265-4f40-897c-6a2ae8b2236c",
     "visible": true,
     "order": 12,
-    "category": "ukrasheniya",
+    "category": "работы-которые-уже-у-своих-хозяек",
     "name": "Закладка",
-    "price": 0,
+    "price": null,
     "description": "Уехала к хозяйке.",
     "media": [
       {
@@ -226,9 +226,9 @@
     "id": "7a2484c5-ea3d-407a-8e03-10d95014f57a",
     "visible": true,
     "order": 14,
-    "category": "ukrasheniya",
+    "category": "работы-которые-уже-у-своих-хозяек",
     "name": "Серьги С-10",
-    "price": 2200,
+    "price": 0,
     "description": "УЕХАЛИ К ХОЗЯЙКЕ\nКрасный монохром\nБусины и рондель- стекло\nДиаметр 3,0 см",
     "media": [
       {
@@ -266,6 +266,69 @@
         "id": "d9c44de7-4633-4857-9ee9-3bba6bc7a619",
         "type": "image",
         "src": "images/ukrasheniya/34264df6-a261-4454-89a4-0391042bf749-d9c44de7-4633-4857-9ee9-3bba6bc7a619.jpg"
+      }
+    ]
+  },
+  {
+    "id": "8a0461f4-d7c9-45f1-9d23-f4d6cbbd1e7b",
+    "visible": true,
+    "order": 16,
+    "category": "работы-которые-уже-у-своих-хозяек",
+    "name": "Кулончик",
+    "price": null,
+    "description": "УЕХАЛ К ХОЗЯЙКЕ",
+    "media": [
+      {
+        "id": "9dd78828-dc7b-4d10-b32b-c08bf0bc3bf4",
+        "type": "image",
+        "src": "images/работы-которые-уже-у-своих-хозяек/8a0461f4-d7c9-45f1-9d23-f4d6cbbd1e7b-9dd78828-dc7b-4d10-b32b-c08bf0bc3bf4.jpg"
+      },
+      {
+        "id": "54540c58-cff4-4b6f-ad78-0572cb73c14d",
+        "type": "image",
+        "src": "images/ukrasheniya/8a0461f4-d7c9-45f1-9d23-f4d6cbbd1e7b-54540c58-cff4-4b6f-ad78-0572cb73c14d.jpg"
+      }
+    ]
+  },
+  {
+    "id": "353fabe3-8515-4609-aef8-7fbd7eea9b94",
+    "visible": true,
+    "order": 17,
+    "category": "работы-которые-уже-у-своих-хозяек",
+    "name": "Оберег \"Хранитель снов\"",
+    "price": null,
+    "description": "Уехал к хозяйке",
+    "media": [
+      {
+        "id": "ae9e7cea-cf97-45a8-a949-77118f74ee80",
+        "type": "image",
+        "src": "images/ukrasheniya/353fabe3-8515-4609-aef8-7fbd7eea9b94-ae9e7cea-cf97-45a8-a949-77118f74ee80.jpg"
+      }
+    ]
+  },
+  {
+    "id": "325b0465-19bf-43f0-8b6c-0c270f4c4554",
+    "visible": true,
+    "order": 18,
+    "category": "работы-которые-уже-у-своих-хозяек",
+    "name": "Оберег \"Хранитель снов\"",
+    "price": null,
+    "description": "Уехал к хозяину",
+    "media": [
+      {
+        "id": "930f405f-3861-46fe-81ea-223489e042c5",
+        "type": "image",
+        "src": "images/работы-которые-уже-у-своих-хозяек/325b0465-19bf-43f0-8b6c-0c270f4c4554-930f405f-3861-46fe-81ea-223489e042c5.jpg"
+      },
+      {
+        "id": "c32dfbf3-5881-48bb-ada7-e26584c304b4",
+        "type": "image",
+        "src": "images/работы-которые-уже-у-своих-хозяек/325b0465-19bf-43f0-8b6c-0c270f4c4554-c32dfbf3-5881-48bb-ada7-e26584c304b4.jpg"
+      },
+      {
+        "id": "08d8e72c-deb7-43dc-97ca-28f574861c61",
+        "type": "image",
+        "src": "images/работы-которые-уже-у-своих-хозяек/325b0465-19bf-43f0-8b6c-0c270f4c4554-08d8e72c-deb7-43dc-97ca-28f574861c61.jpg"
       }
     ]
   }
