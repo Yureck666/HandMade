@@ -27,7 +27,11 @@
       {
         "id": "3a4b06c7-1014-4ac2-a25d-7e3c5ccf416e",
         "type": "image",
-        "src": "images/ukrasheniya/16c2ece8-86b6-4461-89bb-4451f72b097a.jpg"
+        "src": "images/ukrasheniya/16c2ece8-86b6-4461-89bb-4451f72b097a.jpg",
+        "focus": {
+          "x": 35,
+          "y": 50
+        }
       }
     ]
   },
@@ -43,7 +47,11 @@
       {
         "id": "fc58158f-1361-4604-9b68-424c637be1e9",
         "type": "image",
-        "src": "images/ukrasheniya/3ed87b19-51b4-425a-8043-cd558d76df9e.jpg"
+        "src": "images/ukrasheniya/3ed87b19-51b4-425a-8043-cd558d76df9e.jpg",
+        "focus": {
+          "x": 27,
+          "y": 50
+        }
       }
     ]
   },
@@ -59,7 +67,12 @@
       {
         "id": "5c24349a-2447-4d0e-9ec7-42212c563805",
         "type": "image",
-        "src": "images/ukrasheniya/75b3bff2-71e9-4ae7-9679-94dba19a7ab6.jpg"
+        "src": "images/ukrasheniya/75b3bff2-71e9-4ae7-9679-94dba19a7ab6.jpg",
+        "focus": {
+          "x": 50,
+          "y": 50,
+          "zoom": 1.1
+        }
       },
       {
         "id": "a2216b85-a5b9-4405-aaa2-12396ba09187",
@@ -80,7 +93,11 @@
       {
         "id": "a12cf24d-1015-4529-8d3b-91e80bde7c7c",
         "type": "image",
-        "src": "images/ukrasheniya/ae2af377-06b2-49e0-a007-cf51208ad650-a12cf24d-1015-4529-8d3b-91e80bde7c7c.jpg"
+        "src": "images/ukrasheniya/ae2af377-06b2-49e0-a007-cf51208ad650-a12cf24d-1015-4529-8d3b-91e80bde7c7c.jpg",
+        "focus": {
+          "x": 36,
+          "y": 50
+        }
       }
     ]
   },
@@ -96,7 +113,11 @@
       {
         "id": "1da677fe-5f68-4761-8f80-d1e7b8583a20",
         "type": "image",
-        "src": "images/ukrasheniya/7409c04c-7c7f-4cda-9500-497fab6efec8-1da677fe-5f68-4761-8f80-d1e7b8583a20.jpg"
+        "src": "images/ukrasheniya/7409c04c-7c7f-4cda-9500-497fab6efec8-1da677fe-5f68-4761-8f80-d1e7b8583a20.jpg",
+        "focus": {
+          "x": 31,
+          "y": 50
+        }
       }
     ]
   },
@@ -112,7 +133,11 @@
       {
         "id": "355d24ce-f443-4668-8a44-3ada614ad51d",
         "type": "image",
-        "src": "images/ukrasheniya/05e12649-fd4f-46c1-944f-bfffe0e01ffb-355d24ce-f443-4668-8a44-3ada614ad51d.jpg"
+        "src": "images/ukrasheniya/05e12649-fd4f-46c1-944f-bfffe0e01ffb-355d24ce-f443-4668-8a44-3ada614ad51d.jpg",
+        "focus": {
+          "x": 79,
+          "y": 50
+        }
       }
     ]
   },
@@ -128,7 +153,11 @@
       {
         "id": "a815bf37-0893-4500-9fc6-b066e14a0eae",
         "type": "image",
-        "src": "images/ukrasheniya/dd37e1d6-1c9b-4bf7-9f6b-0a7142d6b82b-a815bf37-0893-4500-9fc6-b066e14a0eae.jpg"
+        "src": "images/ukrasheniya/dd37e1d6-1c9b-4bf7-9f6b-0a7142d6b82b-a815bf37-0893-4500-9fc6-b066e14a0eae.jpg",
+        "focus": {
+          "x": 31,
+          "y": 50
+        }
       }
     ]
   },
@@ -144,7 +173,11 @@
       {
         "id": "ccb773f5-a66a-434d-a3db-dd517f27992a",
         "type": "image",
-        "src": "images/ukrasheniya/6d9d7a7e-a7b8-4725-ac1e-4fef386fd0af-ccb773f5-a66a-434d-a3db-dd517f27992a.jpg"
+        "src": "images/ukrasheniya/6d9d7a7e-a7b8-4725-ac1e-4fef386fd0af-ccb773f5-a66a-434d-a3db-dd517f27992a.jpg",
+        "focus": {
+          "x": 40,
+          "y": 50
+        }
       }
     ]
   },
@@ -160,7 +193,11 @@
       {
         "id": "ccb5b487-8379-468d-9643-a20bbef6524a",
         "type": "image",
-        "src": "images/ukrasheniya/81ae788f-f037-4482-83b9-ae9e4e5ed985-ccb5b487-8379-468d-9643-a20bbef6524a.jpg"
+        "src": "images/ukrasheniya/81ae788f-f037-4482-83b9-ae9e4e5ed985-ccb5b487-8379-468d-9643-a20bbef6524a.jpg",
+        "focus": {
+          "x": 67,
+          "y": 50
+        }
       }
     ]
   },
@@ -176,7 +213,11 @@
       {
         "id": "5303cf5b-4778-4324-a3be-80905141e151",
         "type": "image",
-        "src": "images/ukrasheniya/3f943a2a-f26b-4771-a234-dd19ed16bfe7-5303cf5b-4778-4324-a3be-80905141e151.jpg"
+        "src": "images/ukrasheniya/3f943a2a-f26b-4771-a234-dd19ed16bfe7-5303cf5b-4778-4324-a3be-80905141e151.jpg",
+        "focus": {
+          "x": 98,
+          "y": 50
+        }
       },
       {
         "id": "a5343910-1afb-4483-ad96-d497cb8bcd72",
@@ -213,7 +254,12 @@
       {
         "id": "de7f26cc-e5b1-47d1-9445-7a735cee446f",
         "type": "image",
-        "src": "images/ukrasheniya/28bc193e-9b5a-402e-a2ff-00c367751d2a-de7f26cc-e5b1-47d1-9445-7a735cee446f.jpg"
+        "src": "images/ukrasheniya/28bc193e-9b5a-402e-a2ff-00c367751d2a-de7f26cc-e5b1-47d1-9445-7a735cee446f.jpg",
+        "focus": {
+          "x": 50,
+          "y": 29,
+          "zoom": 1.1
+        }
       },
       {
         "id": "3a519f0d-b204-4b2b-a753-a131a691222a",
@@ -234,7 +280,11 @@
       {
         "id": "cf291520-6fb8-4080-9df7-64da828d730b",
         "type": "image",
-        "src": "images/ukrasheniya/7a2484c5-ea3d-407a-8e03-10d95014f57a-cf291520-6fb8-4080-9df7-64da828d730b.jpg"
+        "src": "images/ukrasheniya/7a2484c5-ea3d-407a-8e03-10d95014f57a-cf291520-6fb8-4080-9df7-64da828d730b.jpg",
+        "focus": {
+          "x": 23,
+          "y": 50
+        }
       }
     ]
   },
@@ -250,7 +300,11 @@
       {
         "id": "b74e64e3-5f9f-4e43-8bbd-b64014da7736",
         "type": "image",
-        "src": "images/ukrasheniya/34264df6-a261-4454-89a4-0391042bf749-b74e64e3-5f9f-4e43-8bbd-b64014da7736.jpg"
+        "src": "images/ukrasheniya/34264df6-a261-4454-89a4-0391042bf749-b74e64e3-5f9f-4e43-8bbd-b64014da7736.jpg",
+        "focus": {
+          "x": 50,
+          "y": 50
+        }
       },
       {
         "id": "4381e00d-618f-4200-9f21-3a739348dc77",
@@ -281,7 +335,11 @@
       {
         "id": "9dd78828-dc7b-4d10-b32b-c08bf0bc3bf4",
         "type": "image",
-        "src": "images/работы-которые-уже-у-своих-хозяек/8a0461f4-d7c9-45f1-9d23-f4d6cbbd1e7b-9dd78828-dc7b-4d10-b32b-c08bf0bc3bf4.jpg"
+        "src": "images/работы-которые-уже-у-своих-хозяек/8a0461f4-d7c9-45f1-9d23-f4d6cbbd1e7b-9dd78828-dc7b-4d10-b32b-c08bf0bc3bf4.jpg",
+        "focus": {
+          "x": 50,
+          "y": 50
+        }
       },
       {
         "id": "54540c58-cff4-4b6f-ad78-0572cb73c14d",
@@ -302,7 +360,11 @@
       {
         "id": "ae9e7cea-cf97-45a8-a949-77118f74ee80",
         "type": "image",
-        "src": "images/ukrasheniya/353fabe3-8515-4609-aef8-7fbd7eea9b94-ae9e7cea-cf97-45a8-a949-77118f74ee80.jpg"
+        "src": "images/ukrasheniya/353fabe3-8515-4609-aef8-7fbd7eea9b94-ae9e7cea-cf97-45a8-a949-77118f74ee80.jpg",
+        "focus": {
+          "x": 64,
+          "y": 50
+        }
       }
     ]
   },
@@ -318,7 +380,11 @@
       {
         "id": "930f405f-3861-46fe-81ea-223489e042c5",
         "type": "image",
-        "src": "images/работы-которые-уже-у-своих-хозяек/325b0465-19bf-43f0-8b6c-0c270f4c4554-930f405f-3861-46fe-81ea-223489e042c5.jpg"
+        "src": "images/работы-которые-уже-у-своих-хозяек/325b0465-19bf-43f0-8b6c-0c270f4c4554-930f405f-3861-46fe-81ea-223489e042c5.jpg",
+        "focus": {
+          "x": 55,
+          "y": 50
+        }
       },
       {
         "id": "c32dfbf3-5881-48bb-ada7-e26584c304b4",
