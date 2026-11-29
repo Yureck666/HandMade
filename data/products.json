@@ -74,9 +74,41 @@
     "description": "Фриволите, ручная работа\nБусина белая \"Кошачий глаз\", рондель, бисер.\nРазмер4,3х2,6 см (без швензы)",
     "media": [
       {
-        "id": "2ffd95bc-e197-419a-861c-047e0bac74e5",
+        "id": "a12cf24d-1015-4529-8d3b-91e80bde7c7c",
         "type": "image",
-        "src": "images/ukrasheniya/ae2af377-06b2-49e0-a007-cf51208ad650-2ffd95bc-e197-419a-861c-047e0bac74e5.jpg"
+        "src": "images/ukrasheniya/ae2af377-06b2-49e0-a007-cf51208ad650-a12cf24d-1015-4529-8d3b-91e80bde7c7c.jpg"
+      }
+    ]
+  },
+  {
+    "id": "7409c04c-7c7f-4cda-9500-497fab6efec8",
+    "visible": true,
+    "order": 6,
+    "category": "ukrasheniya",
+    "name": "Серьги-6",
+    "price": 1500,
+    "description": "Фриволите, ручная работа\nБусинка-натуральный жемчуг\nХрустальный рондель\nЧешский бисер\nРазмер 4,3х2,5 см (без швензы)",
+    "media": [
+      {
+        "id": "1da677fe-5f68-4761-8f80-d1e7b8583a20",
+        "type": "image",
+        "src": "images/ukrasheniya/7409c04c-7c7f-4cda-9500-497fab6efec8-1da677fe-5f68-4761-8f80-d1e7b8583a20.jpg"
+      }
+    ]
+  },
+  {
+    "id": "05e12649-fd4f-46c1-944f-bfffe0e01ffb",
+    "visible": true,
+    "order": 7,
+    "category": "ukrasheniya",
+    "name": "Серьги-7",
+    "price": 1500,
+    "description": "Фриволите, ручная работа\nЧешский бисер\nБусина-цветной гематит\nРазмер 4,3х2,5 см (без швензы)",
+    "media": [
+      {
+        "id": "355d24ce-f443-4668-8a44-3ada614ad51d",
+        "type": "image",
+        "src": "images/ukrasheniya/05e12649-fd4f-46c1-944f-bfffe0e01ffb-355d24ce-f443-4668-8a44-3ada614ad51d.jpg"
       }
     ]
   }
