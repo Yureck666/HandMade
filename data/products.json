@@ -63,5 +63,21 @@
         "src": "images/ukrasheniya/75b3bff2-71e9-4ae7-9679-94dba19a7ab6.jpg"
       }
     ]
+  },
+  {
+    "id": "ae2af377-06b2-49e0-a007-cf51208ad650",
+    "visible": true,
+    "order": 5,
+    "category": "ukrasheniya",
+    "name": "Серьги-5",
+    "price": 1300,
+    "description": "Фриволите, ручная работа\nБусина белая \"Кошачий глаз\", рондель, бисер.\nРазмер4,3х2,6 см (без швензы)",
+    "media": [
+      {
+        "id": "2ffd95bc-e197-419a-861c-047e0bac74e5",
+        "type": "image",
+        "src": "images/ukrasheniya/ae2af377-06b2-49e0-a007-cf51208ad650-2ffd95bc-e197-419a-861c-047e0bac74e5.jpg"
+      }
+    ]
   }
 ]

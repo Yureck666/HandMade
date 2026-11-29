@@ -11,8 +11,8 @@
   },
   {
     "id": "vk",
-    "enabled": false,
-    "value": ""
+    "enabled": true,
+    "value": "https://vk.ru/walija"
   },
   {
     "id": "max",
