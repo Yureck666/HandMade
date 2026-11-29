@@ -47,6 +47,7 @@ h1, h2, h3, .logo {
   margin: 0 auto;
   padding: 12px 20px;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
@@ -61,8 +62,8 @@ h1, h2, h3, .logo {
 
 .main-nav {
   display: flex;
-  gap: 18px;
-  overflow-x: auto;
+  flex-wrap: wrap;
+  gap: 8px 10px;
   flex: 1;
   justify-content: center;
 }
@@ -72,12 +73,13 @@ h1, h2, h3, .logo {
   font-size: 15px;
   color: var(--text);
   white-space: nowrap;
-  padding: 6px 2px;
-  border-bottom: 2px solid transparent;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(185, 130, 46, 0.12);
 }
 
 .main-nav a:hover {
-  border-bottom-color: var(--accent-gold);
+  background: rgba(185, 130, 46, 0.22);
 }
 
 .btn-header-contact {
@@ -505,6 +507,12 @@ body.lightbox-open { overflow: hidden; }
   .lightbox-prev { left: 6px; }
   .lightbox-next { right: 6px; }
 
-  .main-nav { display: none; }
-  .header-inner { justify-content: space-between; }
+  .header-inner { justify-content: center; }
+  .main-nav {
+    order: 3;
+    flex: 1 1 100%;
+    gap: 6px 12px;
+    font-size: 14px;
+  }
+  .main-nav a { font-size: 14px; }
 }

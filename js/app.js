@@ -1,26 +1,17 @@
-// Способы связи: id из data/contacts.json → как показать кнопку и как
-// собрать ссылку из сырого значения (номер/логин), которое вводит админка.
+// Способы связи: id из data/contacts.json → как показать кнопку. Для
+// телеграма/VK/MAX ссылка берётся из значения как есть, без каких-либо
+// подстановок — админка хранит там готовую ссылку. Исключение — WhatsApp:
+// там хранится номер телефона (он же нужен для кнопки "Спросить" у товаров),
+// поэтому для него ссылка собирается из номера.
 const CONTACT_TYPES = {
   whatsapp: {
     label: "WhatsApp",
     cssClass: "btn-whatsapp",
     buildUrl: (value) => `https://wa.me/${value.replace(/\D/g, "")}`,
   },
-  telegram: {
-    label: "Telegram",
-    cssClass: "btn-telegram",
-    buildUrl: (value) => `https://t.me/${value.replace(/^@/, "")}`,
-  },
-  vk: {
-    label: "VK",
-    cssClass: "btn-vk",
-    buildUrl: (value) => `https://vk.com/${value.replace(/^@/, "")}`,
-  },
-  max: {
-    label: "MAX",
-    cssClass: "btn-max",
-    buildUrl: (value) => `https://max.ru/${value.replace(/^@/, "")}`,
-  },
+  telegram: { label: "Telegram", cssClass: "btn-telegram" },
+  vk: { label: "VK", cssClass: "btn-vk" },
+  max: { label: "MAX", cssClass: "btn-max" },
 };
 
 let whatsappNumber = "";
@@ -123,6 +114,20 @@ function createMediaSlide(item) {
     img.src = item.src;
     img.alt = "";
     img.loading = "lazy";
+    // focus — часть фото, выбранная в админке, которая должна остаться видна
+    // при обрезке под рамку карточки (object-fit: cover). Без него — центр,
+    // как и было всегда. zoom (необязательный, >1) — доп. увеличение:
+    // object-fit уже заполняет карточку кадром целиком, а scale() вокруг той
+    // же точки "дожимает" зум, показывая более узкую часть этого кадра.
+    if (item.focus && Number.isFinite(item.focus.x) && Number.isFinite(item.focus.y)) {
+      const originStr = `${item.focus.x}% ${item.focus.y}%`;
+      img.style.objectPosition = originStr;
+      const zoom = Number(item.focus.zoom);
+      if (Number.isFinite(zoom) && zoom > 1) {
+        img.style.transform = `scale(${zoom})`;
+        img.style.transformOrigin = originStr;
+      }
+    }
     slide.appendChild(img);
   }
 
@@ -258,8 +263,10 @@ function renderCard(product) {
   const ask = document.createElement("a");
   ask.className = "btn btn-ask";
   ask.href = askLink(product.name || "");
-  ask.target = "_blank";
-  ask.rel = "noopener";
+  if (whatsappNumber) {
+    ask.target = "_blank";
+    ask.rel = "noopener";
+  }
   ask.textContent = "Спросить";
 
   body.append(name, price, desc, ask);
@@ -465,6 +472,21 @@ function renderHero(site) {
   el.textContent = site.heroText;
 }
 
+function renderSiteMeta(site) {
+  if (!site) return;
+  if (site.siteName) {
+    document.title = `${site.siteName} — украшения и игрушки ручной работы`;
+    const logo = document.getElementById("siteLogo");
+    if (logo) logo.textContent = site.siteName;
+    const signature = document.getElementById("footerSignature");
+    if (signature) signature.textContent = site.siteName;
+  }
+  if (site.favicon) {
+    const link = document.getElementById("faviconLink");
+    if (link) link.href = site.favicon;
+  }
+}
+
 function renderContacts(contacts) {
   const container = document.getElementById("contactButtons");
   if (!container) return;
@@ -474,7 +496,7 @@ function renderContacts(contacts) {
     const type = CONTACT_TYPES[c.id];
     if (!type) continue;
     const link = document.createElement("a");
-    link.href = type.buildUrl(c.value);
+    link.href = type.buildUrl ? type.buildUrl(c.value) : c.value;
     link.className = `btn btn-contact ${type.cssClass}`;
     link.target = "_blank";
     link.rel = "noopener";
@@ -499,6 +521,7 @@ async function loadProducts() {
   whatsappNumber = whatsapp ? whatsapp.value.replace(/\D/g, "") : "";
 
   renderHero(site);
+  renderSiteMeta(site);
   renderNav(categoryList);
   renderCategorySections(categoryList, productList);
   renderContacts(contactList);
