@@ -14,12 +14,8 @@ const CONTACT_TYPES = {
   max: { label: "MAX", cssClass: "btn-max" },
 };
 
-let whatsappNumber = "";
-
-function askLink(productName) {
-  if (!whatsappNumber) return "#contacts";
-  const text = encodeURIComponent(`Здравствуйте! Интересует «${productName}»`);
-  return `https://wa.me/${whatsappNumber}?text=${text}`;
+function askLink() {
+  return "#contacts";
 }
 
 function formatPrice(price) {
@@ -262,11 +258,7 @@ function renderCard(product) {
 
   const ask = document.createElement("a");
   ask.className = "btn btn-ask";
-  ask.href = askLink(product.name || "");
-  if (whatsappNumber) {
-    ask.target = "_blank";
-    ask.rel = "noopener";
-  }
+  ask.href = askLink();
   ask.textContent = "Спросить";
 
   body.append(name, price, desc, ask);
@@ -516,9 +508,6 @@ async function loadProducts() {
   const categoryList = Array.isArray(categories) ? categories : [];
   const productList = Array.isArray(products) ? products : [];
   const contactList = Array.isArray(contacts) ? contacts : [];
-
-  const whatsapp = contactList.find((c) => c.id === "whatsapp" && c.enabled && c.value);
-  whatsappNumber = whatsapp ? whatsapp.value.replace(/\D/g, "") : "";
 
   renderHero(site);
   renderSiteMeta(site);
