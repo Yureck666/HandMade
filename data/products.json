@@ -158,5 +158,63 @@
         "src": "images/ukrasheniya/81ae788f-f037-4482-83b9-ae9e4e5ed985-ccb5b487-8379-468d-9643-a20bbef6524a.jpg"
       }
     ]
+  },
+  {
+    "id": "3f943a2a-f26b-4771-a234-dd19ed16bfe7",
+    "visible": true,
+    "order": 11,
+    "category": "ukrasheniya",
+    "name": "Кулон",
+    "price": 0,
+    "description": "Живет у хозяйки.",
+    "media": [
+      {
+        "id": "5303cf5b-4778-4324-a3be-80905141e151",
+        "type": "image",
+        "src": "images/ukrasheniya/3f943a2a-f26b-4771-a234-dd19ed16bfe7-5303cf5b-4778-4324-a3be-80905141e151.jpg"
+      },
+      {
+        "id": "a5343910-1afb-4483-ad96-d497cb8bcd72",
+        "type": "image",
+        "src": "images/ukrasheniya/3f943a2a-f26b-4771-a234-dd19ed16bfe7-a5343910-1afb-4483-ad96-d497cb8bcd72.jpg"
+      }
+    ]
+  },
+  {
+    "id": "55710876-c265-4f40-897c-6a2ae8b2236c",
+    "visible": true,
+    "order": 12,
+    "category": "ukrasheniya",
+    "name": "Закладка",
+    "price": 0,
+    "description": "Уехала к хозяйке.",
+    "media": [
+      {
+        "id": "d5fe0428-b47e-4b0e-91b4-3b5984ddc91e",
+        "type": "image",
+        "src": "images/ukrasheniya/55710876-c265-4f40-897c-6a2ae8b2236c-d5fe0428-b47e-4b0e-91b4-3b5984ddc91e.jpg"
+      }
+    ]
+  },
+  {
+    "id": "28bc193e-9b5a-402e-a2ff-00c367751d2a",
+    "visible": true,
+    "order": 13,
+    "category": "ukrasheniya",
+    "name": "Для часов",
+    "price": 500,
+    "description": "Украшение для часов\nПришивается самостоятельно на браслет\nРазмер 2,5х1,8 см\nВозможен заказ при наличии у меня материала",
+    "media": [
+      {
+        "id": "de7f26cc-e5b1-47d1-9445-7a735cee446f",
+        "type": "image",
+        "src": "images/ukrasheniya/28bc193e-9b5a-402e-a2ff-00c367751d2a-de7f26cc-e5b1-47d1-9445-7a735cee446f.jpg"
+      },
+      {
+        "id": "3a519f0d-b204-4b2b-a753-a131a691222a",
+        "type": "image",
+        "src": "images/ukrasheniya/28bc193e-9b5a-402e-a2ff-00c367751d2a-3a519f0d-b204-4b2b-a753-a131a691222a.jpg"
+      }
+    ]
   }
 ]
