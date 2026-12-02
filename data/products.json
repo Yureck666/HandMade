@@ -486,5 +486,25 @@
         "src": "images/работы-которые-уже-у-своих-хозяек/c3ed48fc-429d-496a-9904-4deb994a7cc5-fcfbeffc-e326-4924-8d65-248a6daa594e.jpg"
       }
     ]
+  },
+  {
+    "id": "711b249a-8923-4061-87ac-c4dfcf3c5293",
+    "visible": true,
+    "order": 22,
+    "category": "ukrasheniya",
+    "name": "Серьги С-12",
+    "price": 1100,
+    "description": "Фриволите, ручная работа. Нить под красное золото, чешский бисер. Размер 3,8х1,5 см. Эластичная форма.",
+    "media": [
+      {
+        "id": "01d09302-c47d-4a5d-8ad8-13ed44d90826",
+        "type": "image",
+        "src": "images/ukrasheniya/711b249a-8923-4061-87ac-c4dfcf3c5293-01d09302-c47d-4a5d-8ad8-13ed44d90826.jpg",
+        "focus": {
+          "x": 48,
+          "y": 50
+        }
+      }
+    ]
   }
 ]
