@@ -506,5 +506,25 @@
         }
       }
     ]
+  },
+  {
+    "id": "bd91ea6b-ff26-4ade-b11b-b7f4643c4e8a",
+    "visible": true,
+    "order": 23,
+    "category": "ukrasheniya",
+    "name": "Серьги С-13",
+    "price": 1300,
+    "description": "Фриволите, ручная работа. Новогодний стиль. Размер 6,0х2,0 см",
+    "media": [
+      {
+        "id": "7cc1f138-5223-4aba-9f73-6ce9c2a51405",
+        "type": "image",
+        "src": "images/ukrasheniya/bd91ea6b-ff26-4ade-b11b-b7f4643c4e8a-7cc1f138-5223-4aba-9f73-6ce9c2a51405.jpg",
+        "focus": {
+          "x": 89,
+          "y": 50
+        }
+      }
+    ]
   }
 ]
