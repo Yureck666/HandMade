@@ -1,12 +1,12 @@
 [
   {
     "id": "whatsapp",
-    "enabled": true,
+    "enabled": false,
     "value": "+79161151362"
   },
   {
     "id": "telegram",
-    "enabled": true,
+    "enabled": false,
     "value": "@ZWWpsy"
   },
   {

@@ -199,10 +199,10 @@
     "id": "81ae788f-f037-4482-83b9-ae9e4e5ed985",
     "visible": true,
     "order": 10,
-    "category": "ukrasheniya",
+    "category": "работы-которые-уже-у-своих-хозяек",
     "name": "Серьги С-9 агат",
-    "price": 2100,
-    "description": "Фриволите, ручная работа\nБусина-натуральный АГАТ.\nБисер \"Черная ночь\".\nШвензы-серый металлик.\nДиаметр 3,0 см.",
+    "price": null,
+    "description": "УЕХАЛИ К ХОЗЯЙКЕ\nФриволите, ручная работа.\nБусина-натуральный АГАТ.\nБисер \"Черная ночь\".\nШвензы-серый металлик.\nДиаметр 3,0 см.",
     "media": [
       {
         "id": "ccb5b487-8379-468d-9643-a20bbef6524a",
@@ -369,7 +369,7 @@
     "category": "работы-которые-уже-у-своих-хозяек",
     "name": "Оберег \"Хранитель снов\" О-3",
     "price": null,
-    "description": "Уехал к хозяйке",
+    "description": "УЕХАЛ К ХОЗЯЙКЕ",
     "media": [
       {
         "id": "ae9e7cea-cf97-45a8-a949-77118f74ee80",
@@ -379,6 +379,11 @@
           "x": 64,
           "y": 50
         }
+      },
+      {
+        "id": "6b281d72-ee30-4147-b686-d4c5c80028b1",
+        "type": "image",
+        "src": "images/работы-которые-уже-у-своих-хозяек/353fabe3-8515-4609-aef8-7fbd7eea9b94-6b281d72-ee30-4147-b686-d4c5c80028b1.jpg"
       }
     ]
   },
@@ -452,6 +457,71 @@
         "src": "images/ukrasheniya/a721d3af-3d17-4316-ac2c-90884ec37d57-6d9ac800-62e2-40e7-a706-c64a9dac78b7.jpg",
         "focus": {
           "x": 58,
+          "y": 50
+        }
+      }
+    ]
+  },
+  {
+    "id": "c3ed48fc-429d-496a-9904-4deb994a7cc5",
+    "visible": true,
+    "order": 21,
+    "category": "работы-которые-уже-у-своих-хозяек",
+    "name": "Хранитель Таланта",
+    "price": null,
+    "description": "ОБЕРЕГАЕТ ХОЗЯЙКУ.",
+    "media": [
+      {
+        "id": "bbcbbedb-24ea-4184-88fd-d3b592cb6491",
+        "type": "image",
+        "src": "images/работы-которые-уже-у-своих-хозяек/c3ed48fc-429d-496a-9904-4deb994a7cc5-bbcbbedb-24ea-4184-88fd-d3b592cb6491.jpg",
+        "focus": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      {
+        "id": "fcfbeffc-e326-4924-8d65-248a6daa594e",
+        "type": "image",
+        "src": "images/работы-которые-уже-у-своих-хозяек/c3ed48fc-429d-496a-9904-4deb994a7cc5-fcfbeffc-e326-4924-8d65-248a6daa594e.jpg"
+      }
+    ]
+  },
+  {
+    "id": "711b249a-8923-4061-87ac-c4dfcf3c5293",
+    "visible": true,
+    "order": 22,
+    "category": "ukrasheniya",
+    "name": "Серьги С-12",
+    "price": 1100,
+    "description": "Фриволите, ручная работа. Нить под красное золото, чешский бисер. Размер 3,8х1,5 см. Эластичная форма.",
+    "media": [
+      {
+        "id": "01d09302-c47d-4a5d-8ad8-13ed44d90826",
+        "type": "image",
+        "src": "images/ukrasheniya/711b249a-8923-4061-87ac-c4dfcf3c5293-01d09302-c47d-4a5d-8ad8-13ed44d90826.jpg",
+        "focus": {
+          "x": 48,
+          "y": 50
+        }
+      }
+    ]
+  },
+  {
+    "id": "bd91ea6b-ff26-4ade-b11b-b7f4643c4e8a",
+    "visible": true,
+    "order": 23,
+    "category": "ukrasheniya",
+    "name": "Серьги С-13",
+    "price": 1300,
+    "description": "Фриволите, ручная работа. Новогодний стиль. Размер 6,0х2,0 см",
+    "media": [
+      {
+        "id": "d129b490-7192-400c-a5a5-8059cff90737",
+        "type": "image",
+        "src": "images/ukrasheniya/bd91ea6b-ff26-4ade-b11b-b7f4643c4e8a-d129b490-7192-400c-a5a5-8059cff90737.jpg",
+        "focus": {
+          "x": 82,
           "y": 50
         }
       }
