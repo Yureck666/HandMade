@@ -2,7 +2,7 @@
   {
     "id": "f2f42fc2-b5e0-4c13-b3f9-dc161f65cda3",
     "visible": true,
-    "order": 5,
+    "order": 7,
     "category": "работы-которые-уже-у-своих-хозяек",
     "name": "Оберег \"Хранитель снов\" О-1",
     "price": null,
@@ -18,7 +18,7 @@
   {
     "id": "16c2ece8-86b6-4461-89bb-4451f72b097a",
     "visible": true,
-    "order": 3,
+    "order": 7,
     "category": "ukrasheniya",
     "name": "Серьги С-1",
     "price": 1600,
@@ -38,7 +38,7 @@
   {
     "id": "3ed87b19-51b4-425a-8043-cd558d76df9e",
     "visible": true,
-    "order": 2,
+    "order": 6,
     "category": "ukrasheniya",
     "name": "Серьги С-2",
     "price": 2000,
@@ -58,7 +58,7 @@
   {
     "id": "75b3bff2-71e9-4ae7-9679-94dba19a7ab6",
     "visible": true,
-    "order": 6,
+    "order": 8,
     "category": "работы-которые-уже-у-своих-хозяек",
     "name": "Серьги С-3",
     "price": null,
@@ -84,7 +84,7 @@
   {
     "id": "ae2af377-06b2-49e0-a007-cf51208ad650",
     "visible": true,
-    "order": 5,
+    "order": 9,
     "category": "ukrasheniya",
     "name": "Серьги С-4 кошачий глаз",
     "price": 1500,
@@ -104,7 +104,7 @@
   {
     "id": "7409c04c-7c7f-4cda-9500-497fab6efec8",
     "visible": true,
-    "order": 6,
+    "order": 10,
     "category": "ukrasheniya",
     "name": "Серьги С-5 жемчуг",
     "price": 1800,
@@ -133,7 +133,7 @@
   {
     "id": "05e12649-fd4f-46c1-944f-bfffe0e01ffb",
     "visible": true,
-    "order": 7,
+    "order": 11,
     "category": "ukrasheniya",
     "name": "Серьги С-6 гематит",
     "price": 1500,
@@ -158,7 +158,7 @@
   {
     "id": "dd37e1d6-1c9b-4bf7-9f6b-0a7142d6b82b",
     "visible": true,
-    "order": 8,
+    "order": 12,
     "category": "ukrasheniya",
     "name": "Серьги С-7 сердолик",
     "price": 1600,
@@ -178,7 +178,7 @@
   {
     "id": "6d9d7a7e-a7b8-4725-ac1e-4fef386fd0af",
     "visible": true,
-    "order": 1,
+    "order": 5,
     "category": "ukrasheniya",
     "name": "Серьги С-8",
     "price": 1500,
@@ -198,7 +198,7 @@
   {
     "id": "81ae788f-f037-4482-83b9-ae9e4e5ed985",
     "visible": true,
-    "order": 1,
+    "order": 3,
     "category": "работы-которые-уже-у-своих-хозяек",
     "name": "Серьги С-9 агат",
     "price": null,
@@ -218,7 +218,7 @@
   {
     "id": "3f943a2a-f26b-4771-a234-dd19ed16bfe7",
     "visible": true,
-    "order": 7,
+    "order": 9,
     "category": "работы-которые-уже-у-своих-хозяек",
     "name": "Кулон Кб-1",
     "price": null,
@@ -243,7 +243,7 @@
   {
     "id": "55710876-c265-4f40-897c-6a2ae8b2236c",
     "visible": true,
-    "order": 4,
+    "order": 6,
     "category": "работы-которые-уже-у-своих-хозяек",
     "name": "Закладка З-1",
     "price": null,
@@ -259,7 +259,7 @@
   {
     "id": "28bc193e-9b5a-402e-a2ff-00c367751d2a",
     "visible": true,
-    "order": 4,
+    "order": 8,
     "category": "ukrasheniya",
     "name": "Для часов",
     "price": 600,
@@ -285,7 +285,7 @@
   {
     "id": "7a2484c5-ea3d-407a-8e03-10d95014f57a",
     "visible": true,
-    "order": 3,
+    "order": 5,
     "category": "работы-которые-уже-у-своих-хозяек",
     "name": "Серьги С-10",
     "price": null,
@@ -340,7 +340,7 @@
   {
     "id": "8a0461f4-d7c9-45f1-9d23-f4d6cbbd1e7b",
     "visible": true,
-    "order": 8,
+    "order": 10,
     "category": "работы-которые-уже-у-своих-хозяек",
     "name": "Кулончик Кк-1",
     "price": null,
@@ -365,7 +365,7 @@
   {
     "id": "353fabe3-8515-4609-aef8-7fbd7eea9b94",
     "visible": true,
-    "order": 9,
+    "order": 11,
     "category": "работы-которые-уже-у-своих-хозяек",
     "name": "Оберег \"Хранитель снов\" О-3",
     "price": null,
@@ -390,7 +390,7 @@
   {
     "id": "325b0465-19bf-43f0-8b6c-0c270f4c4554",
     "visible": true,
-    "order": 10,
+    "order": 12,
     "category": "работы-которые-уже-у-своих-хозяек",
     "name": "Оберег \"Хранитель снов\" О-2",
     "price": null,
@@ -420,7 +420,7 @@
   {
     "id": "9d08c116-75f8-4e45-894e-134697c50658",
     "visible": true,
-    "order": 2,
+    "order": 4,
     "category": "работы-которые-уже-у-своих-хозяек",
     "name": "Кулон Кб-2",
     "price": null,
@@ -445,10 +445,10 @@
   {
     "id": "a721d3af-3d17-4316-ac2c-90884ec37d57",
     "visible": true,
-    "order": 9,
+    "order": 13,
     "category": "ukrasheniya",
     "name": "Серьги С-11",
-    "price": 1200,
+    "price": 1400,
     "description": "фриволите, ручная работа.\nРондель \"Черная ночь\"- стекло, бисер с зелено-синим отливом.\nРазмер 4,0х2,5 см",
     "media": [
       {
@@ -465,7 +465,7 @@
   {
     "id": "c3ed48fc-429d-496a-9904-4deb994a7cc5",
     "visible": true,
-    "order": 11,
+    "order": 13,
     "category": "работы-которые-уже-у-своих-хозяек",
     "name": "Хранитель Таланта",
     "price": null,
@@ -490,7 +490,7 @@
   {
     "id": "711b249a-8923-4061-87ac-c4dfcf3c5293",
     "visible": true,
-    "order": 10,
+    "order": 14,
     "category": "ukrasheniya",
     "name": "Серьги С-12",
     "price": 1600,
@@ -510,7 +510,7 @@
   {
     "id": "bd91ea6b-ff26-4ade-b11b-b7f4643c4e8a",
     "visible": true,
-    "order": 11,
+    "order": 15,
     "category": "ukrasheniya",
     "name": "Серьги С-13",
     "price": 1300,
@@ -524,6 +524,179 @@
           "x": 82,
           "y": 50
         }
+      }
+    ]
+  },
+  {
+    "id": "cfe5d357-2c0f-41fa-a8a3-685f00d1d91a",
+    "visible": true,
+    "order": 2,
+    "category": "работы-которые-уже-у-своих-хозяек",
+    "name": "Браслетик Б-1",
+    "price": null,
+    "description": "У ХОЗЯЙКИ\nБраслетик. Фриволите. Ручная работа. Жемчуг натуральный. Синий узор. Цепочка регулируемая. Размер узора 3,5 см",
+    "media": [
+      {
+        "id": "2b486dba-aed0-4a63-864b-2b4994f32f5c",
+        "type": "image",
+        "src": "images/работы-которые-уже-у-своих-хозяек/cfe5d357-2c0f-41fa-a8a3-685f00d1d91a-2b486dba-aed0-4a63-864b-2b4994f32f5c.jpg",
+        "focus": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      {
+        "id": "1ad9a2cb-5c02-4df3-8ae3-006e9afaed8c",
+        "type": "image",
+        "src": "images/работы-которые-уже-у-своих-хозяек/cfe5d357-2c0f-41fa-a8a3-685f00d1d91a-1ad9a2cb-5c02-4df3-8ae3-006e9afaed8c.jpg",
+        "focus": {
+          "x": 31,
+          "y": 50
+        }
+      }
+    ]
+  },
+  {
+    "id": "594445e3-23d4-4ecf-b95c-2a5e6481a6b8",
+    "visible": true,
+    "order": 1,
+    "category": "работы-которые-уже-у-своих-хозяек",
+    "name": "Браслетик Б-2",
+    "price": null,
+    "description": "У ХОЗЯЙКИ.\nБраслетик. Фриволите. Ручная работа. Снежинка с натуральным жемчугом. Цепочка регулируемая.",
+    "media": [
+      {
+        "id": "30c4ed31-f506-4aba-8f47-dec3ce26138b",
+        "type": "image",
+        "src": "images/ukrasheniya/594445e3-23d4-4ecf-b95c-2a5e6481a6b8-30c4ed31-f506-4aba-8f47-dec3ce26138b.jpg",
+        "focus": {
+          "x": 21,
+          "y": 50
+        }
+      },
+      {
+        "id": "cfdc11de-f115-4baa-adc0-6fc1ae4ae7a7",
+        "type": "image",
+        "src": "images/ukrasheniya/594445e3-23d4-4ecf-b95c-2a5e6481a6b8-cfdc11de-f115-4baa-adc0-6fc1ae4ae7a7.jpg",
+        "focus": {
+          "x": 50,
+          "y": 44
+        }
+      },
+      {
+        "id": "bac465a5-ca31-4441-8f5c-82407a564190",
+        "type": "image",
+        "src": "images/ukrasheniya/594445e3-23d4-4ecf-b95c-2a5e6481a6b8-bac465a5-ca31-4441-8f5c-82407a564190.jpg",
+        "focus": {
+          "x": 30,
+          "y": 50
+        }
+      }
+    ]
+  },
+  {
+    "id": "abced72c-8cba-4a55-bad1-51e0bac036f5",
+    "visible": true,
+    "order": 2,
+    "category": "ukrasheniya",
+    "name": "Браслетик Б-3",
+    "price": 1200,
+    "description": "Браслетик. Снежинка с натуральным жемчугом. Фриволите.Ручная работа. Цепочка регулируемая. Диаметр 3,5 см.",
+    "media": [
+      {
+        "id": "c69cbaa3-5016-409b-bc2b-0e077db64a14",
+        "type": "image",
+        "src": "images/ukrasheniya/abced72c-8cba-4a55-bad1-51e0bac036f5-c69cbaa3-5016-409b-bc2b-0e077db64a14.jpg"
+      },
+      {
+        "id": "4f5fa037-58bb-432d-baae-9d550f9edf89",
+        "type": "image",
+        "src": "images/ukrasheniya/abced72c-8cba-4a55-bad1-51e0bac036f5-4f5fa037-58bb-432d-baae-9d550f9edf89.jpg"
+      }
+    ]
+  },
+  {
+    "id": "c00b7de5-a1aa-4190-90e6-2d1de6849709",
+    "visible": true,
+    "order": 3,
+    "category": "ukrasheniya",
+    "name": "Браслетик Б-4",
+    "price": 1200,
+    "description": "Браслетик. Натуральный жемчуг. Ручная работа, фриволите. Цепочка регулируемая. Размер 3,5 на 2,0 см",
+    "media": [
+      {
+        "id": "13658004-bcf4-4fca-b503-ef9442b038ca",
+        "type": "image",
+        "src": "images/ukrasheniya/c00b7de5-a1aa-4190-90e6-2d1de6849709-13658004-bcf4-4fca-b503-ef9442b038ca.jpg"
+      },
+      {
+        "id": "bd5098bb-e5c5-48e2-af1a-3e8241baf41c",
+        "type": "image",
+        "src": "images/ukrasheniya/c00b7de5-a1aa-4190-90e6-2d1de6849709-bd5098bb-e5c5-48e2-af1a-3e8241baf41c.jpg"
+      },
+      {
+        "id": "04ee0233-4c59-418e-9751-42a570fd364f",
+        "type": "image",
+        "src": "images/ukrasheniya/c00b7de5-a1aa-4190-90e6-2d1de6849709-04ee0233-4c59-418e-9751-42a570fd364f.jpg"
+      }
+    ]
+  },
+  {
+    "id": "cfe8fb9b-56a3-4cb5-b2a5-c9d8f322ea34",
+    "visible": true,
+    "order": 4,
+    "category": "ukrasheniya",
+    "name": "Серьги С-14",
+    "price": 1600,
+    "description": "Ручная работа. Фриволите. Нежно-молочного цвета с нежным кристаллом. Чешский бисер. Фурнитура под золото. Диаметр 3,2 см.",
+    "media": [
+      {
+        "id": "b7f5c511-108f-407d-8c22-490e7a7ead3c",
+        "type": "image",
+        "src": "images/ukrasheniya/cfe8fb9b-56a3-4cb5-b2a5-c9d8f322ea34-b7f5c511-108f-407d-8c22-490e7a7ead3c.jpg",
+        "focus": {
+          "x": 100,
+          "y": 50
+        }
+      },
+      {
+        "id": "1ac2f121-6d0f-46e3-a0a7-514ba703038b",
+        "type": "image",
+        "src": "images/ukrasheniya/cfe8fb9b-56a3-4cb5-b2a5-c9d8f322ea34-1ac2f121-6d0f-46e3-a0a7-514ba703038b.jpg",
+        "focus": {
+          "x": 100,
+          "y": 50
+        }
+      }
+    ]
+  },
+  {
+    "id": "d0f1ffb6-3984-4f17-9692-746f2423ac35",
+    "visible": true,
+    "order": 1,
+    "category": "ukrasheniya",
+    "name": "Серьги с агатом С-15",
+    "price": 2300,
+    "description": "Ручная работа. Серьги с натуральным агатом. Бусинки рондель-\"черная ночь\". Бисер \"Кофе\". Швензы-металлик. Диаметр 3,0 см.",
+    "media": [
+      {
+        "id": "68c5f2df-d76f-4e9e-8110-cb37605af363",
+        "type": "image",
+        "src": "images/ukrasheniya/d0f1ffb6-3984-4f17-9692-746f2423ac35-68c5f2df-d76f-4e9e-8110-cb37605af363.jpg",
+        "focus": {
+          "x": 78,
+          "y": 50
+        }
+      },
+      {
+        "id": "df89317e-ecfb-48b7-ad30-12a2c42b214c",
+        "type": "image",
+        "src": "images/ukrasheniya/d0f1ffb6-3984-4f17-9692-746f2423ac35-df89317e-ecfb-48b7-ad30-12a2c42b214c.jpg"
+      },
+      {
+        "id": "0d1e9a32-c7ad-429a-98e2-5edf6f55ced5",
+        "type": "image",
+        "src": "images/ukrasheniya/d0f1ffb6-3984-4f17-9692-746f2423ac35-0d1e9a32-c7ad-429a-98e2-5edf6f55ced5.jpg"
       }
     ]
   }
